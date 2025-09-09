@@ -1,0 +1,37 @@
+Project 5: Hyperparameter Optimization for Titanic Survival Classifier
+Project Title: Hyperparameter Optimization of Machine Learning Models for Titanic Survival Prediction
+Project Goal: To systematically optimize the hyperparameters of a chosen machine learning model (Logistic Regression or Decision Tree) for the Titanic survival classification task. The objective is to identify the optimal set of hyperparameters that maximize model performance, demonstrating the impact of hyperparameter tuning compared to default model settings.
+Objectives:
+1. Model Selection and Initialization:
+o Select either Logistic Regression or Decision Trees as the base model for hyperparameter optimization.
+o Initialize the chosen model with its default parameters to establish a baseline performance.
+2. Hyperparameter Search Strategy Implementation:
+o Implement two distinct hyperparameter search strategies:
+ Grid Search: Systematically explore a predefined grid of hyperparameter values for the selected model.
+ Randomized Search: Randomly sample hyperparameter values from specified distributions for the selected model.
+o Both search methods should incorporate cross-validation to ensure robust evaluation of hyperparameter combinations.
+3. Model Training and Evaluation:
+o Train models using both Grid Search and Randomized Search to find the best performing hyperparameter sets.
+o Evaluate the performance of the best models identified by each search method using appropriate classification metrics (e.g., accuracy, precision, recall, F1-score) on a held-out test set.
+4. Performance Comparison and Analysis:
+o Compare the performance of the model with default parameters against the performance of the models tuned by Grid Search and Randomized Search.
+o Document the optimal hyperparameters found by each search method.
+o Analyze and present the improvement in evaluation metrics achieved through hyperparameter optimization.
+Tools/Libraries:
+• Python 3.x
+• Pandas (for data manipulation, assuming a preprocessed dataset)
+• Scikit-learn (for model implementations: LogisticRegression, DecisionTreeClassifier, GridSearchCV, RandomizedSearchCV, and classification metrics: accuracy_score, precision_score, recall_score, f1_score)
+• NumPy (for numerical operations, if needed)
+Deliverables:
+• A well-structured and commented Python script (.py or .ipynb) demonstrating the implementation of Grid Search and Randomized Search.
+• Clear output of the performance metrics (e.g., accuracy, F1-score) for:
+o The default model.
+o The best model from Grid Search.
+o The best model from Randomized Search.
+• Documentation (inline comments or markdown) detailing the search spaces defined for each method and the rationale behind choosing them.
+• A summary table or visualization comparing the performance of the default and tuned models.
+Success Criteria:
+• Both Grid Search and Randomized Search are correctly implemented and executed.
+• Optimal hyperparameters are identified by each search method.
+• A clear comparison of default vs. tuned model performance is provided, showcasing any improvements.
+• The code is efficient, readable, and reproducible.
